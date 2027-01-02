@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "9ec91ea7daf10b2979afe62da104729b9d97eb01",
+    "author": "Claude <noreply@anthropic.com>",
+    "time": "2027-01-02T14:35:11Z",
+    "files": 1,
+    "merge": false,
+    "message": "Use a token to upload the code coverage, only do so from main\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
+  },
+  "repo": "https://github.com/ropensci/tracerer",
+  "pkg": "tracerer",
+  "time": "2027-01-02T14:52:27Z"
+}
